@@ -1,0 +1,25 @@
+# 本地草稿、截图、实验目录
+preview/
+_shots*/
+_bak_*/
+_foliage/
+_mm/
+_pics/
+_spec/
+_src/
+_tmp_shots/
+.impeccable/
+
+# 工具与本地依赖
+tools/
+node_modules/
+__pycache__/
+*.pyc
+
+# 本地启动器
+打开作品集.bat
+*.ps1
+
+# 本地说明文档（README 除外）
+/*.md
+!/README.md
